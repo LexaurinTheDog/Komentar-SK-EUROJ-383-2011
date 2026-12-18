@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 383/2011 Z. z. o zastúpení Slovenskej republiky v Eurojuste
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon upravuje vnútroštátne aspekty účasti Slovenskej republiky v Eurojuste – orgáne Európskej únie pre justičnú spoluprácu v trestných veciach. Neupravuje Eurojust samotný (ten je zriadený právom Únie), ale určuje, kto Slovenskú republiku v Eurojuste zastupuje, ako sa ustanovuje, aké má oprávnenia a povinnosti a ako s ním musia spolupracovať orgány činné v trestnom konaní, súdy a iné štátne orgány.
 
 ## O tomto komentári
